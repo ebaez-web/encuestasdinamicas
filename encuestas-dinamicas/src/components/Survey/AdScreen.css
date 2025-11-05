@@ -1,0 +1,82 @@
+/* src/components/Survey/AdScreen.css */
+.ad-screen {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  animation: fadeIn 0.8s ease;
+}
+
+.ad-image-container {
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 30px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.ad-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ad-content {
+  max-width: 600px;
+}
+
+.ad-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.ad-subtitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.ad-description {
+  font-size: 18px;
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .ad-screen {
+    padding: 24px;
+  }
+
+  .ad-title {
+    font-size: 28px;
+  }
+
+  .ad-subtitle {
+    font-size: 20px;
+  }
+
+  .ad-description {
+    font-size: 16px;
+  }
+}

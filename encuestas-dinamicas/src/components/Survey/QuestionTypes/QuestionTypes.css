@@ -1,0 +1,154 @@
+/* src/components/Survey/QuestionTypes/QuestionTypes.css */
+
+.question-content {
+  padding: 20px 0;
+}
+
+/* Rating Scale 1-10 */
+.rating-labels {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0 10px;
+  font-size: 14px;
+  color: var(--gray-600);
+  font-weight: 500;
+  padding: 0 5px;
+}
+
+.rating-scale {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin: 20px 0;
+}
+
+.rating-button {
+  flex: 1;
+  max-width: 60px;
+  height: 60px;
+  border: 2px solid var(--gray-200);
+  border-radius: 12px;
+  background: var(--gray-50);
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gray-800);
+  transition: all 0.3s ease;
+}
+
+.rating-button:hover:not(:disabled) {
+  border-color: var(--primary-color);
+  background: white;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rating-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Stars */
+.stars-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.star-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s;
+}
+
+.star-button:hover:not(:disabled) {
+  transform: scale(1.2);
+}
+
+.star-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.star-icon {
+  font-size: 60px;
+  display: block;
+  line-height: 1;
+}
+
+.star-button.hovered .star-icon {
+  filter: drop-shadow(0 0 8px rgba(255, 193, 7, 0.5));
+}
+
+.stars-hint {
+  text-align: center;
+  font-size: 14px;
+  color: var(--gray-600);
+  margin-top: 15px;
+}
+
+/* Options Grid */
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.option-button {
+  padding: 20px 24px;
+  border: 2px solid var(--gray-200);
+  border-radius: 12px;
+  background: var(--gray-50);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--gray-800);
+}
+
+.option-button:hover:not(:disabled) {
+  border-color: var(--primary-color);
+  background: white;
+  transform: translateX(5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.option-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.option-text {
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .rating-scale {
+    gap: 4px;
+  }
+
+  .rating-button {
+    max-width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  .star-icon {
+    font-size: 50px;
+  }
+
+  .thumbs-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .thumb-button {
+    width: 100%;
+  }
+}
